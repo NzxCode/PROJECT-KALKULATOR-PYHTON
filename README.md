@@ -1,1 +1,1 @@
-HELLO! LU BISA BET LIAT KODINGAN PUNYA GW YANG PROYEK PERTAMA
+Simple Calculator application built with Python to practice backend logic and arithmetic operations.
